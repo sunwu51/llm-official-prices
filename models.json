@@ -108,20 +108,6 @@
     "cache_read": 0.2,
     "cache_write": 5
   },
-  "claude-sonnet-4-5": {
-    "provider": "anthropic",
-    "input": 3,
-    "output": 15,
-    "cache_read": 0.3,
-    "cache_write": 3.75
-  },
-  "claude-sonnet-4-5-20250929": {
-    "provider": "anthropic",
-    "input": 3,
-    "output": 15,
-    "cache_read": 0.3,
-    "cache_write": 3.75
-  },
   "claude-sonnet-4-6": {
     "provider": "anthropic",
     "input": 3,
@@ -194,66 +180,6 @@
     "reasoning": 0.6,
     "cache_read": 0.003
   },
-  "deepseek-r1": {
-    "provider": "alibaba-cn",
-    "input": 0.574,
-    "output": 2.294
-  },
-  "deepseek-r1-0528": {
-    "provider": "alibaba-cn",
-    "input": 0.574,
-    "output": 2.294
-  },
-  "deepseek-r1-distill-llama-70b": {
-    "provider": "alibaba-cn",
-    "input": 0.287,
-    "output": 0.861
-  },
-  "deepseek-r1-distill-llama-8b": {
-    "provider": "alibaba-cn",
-    "input": 0,
-    "output": 0
-  },
-  "deepseek-r1-distill-qwen-1-5b": {
-    "provider": "alibaba-cn",
-    "input": 0,
-    "output": 0
-  },
-  "deepseek-r1-distill-qwen-14b": {
-    "provider": "alibaba-cn",
-    "input": 0.144,
-    "output": 0.431
-  },
-  "deepseek-r1-distill-qwen-32b": {
-    "provider": "alibaba-cn",
-    "input": 0.287,
-    "output": 0.861
-  },
-  "deepseek-r1-distill-qwen-7b": {
-    "provider": "alibaba-cn",
-    "input": 0.072,
-    "output": 0.144
-  },
-  "deepseek-v3": {
-    "provider": "alibaba-cn",
-    "input": 0.287,
-    "output": 1.147
-  },
-  "deepseek-v3-1": {
-    "provider": "alibaba-cn",
-    "input": 0.574,
-    "output": 1.721
-  },
-  "deepseek-v3-2-exp": {
-    "provider": "alibaba-cn",
-    "input": 0.287,
-    "output": 0.431
-  },
-  "deepseek-v3.2": {
-    "provider": "alibaba-cn",
-    "input": 0.299433,
-    "output": 0.449149
-  },
   "deepseek-v4-flash": {
     "provider": "deepseek",
     "input": 0.15,
@@ -291,7 +217,7 @@
     "input": 0.3,
     "output": 2.5,
     "cache_read": 0.03,
-    "input_audio": 1
+    "input_audio": 0.3
   },
   "gemini-2.5-flash-image": {
     "provider": "google",
@@ -312,25 +238,9 @@
   },
   "gemini-2.5-pro": {
     "provider": "google",
-    "input": 1.25,
-    "output": 10,
-    "cache_read": 0.125,
-    "tiers": [
-      {
-        "input": 2.5,
-        "output": 15,
-        "cache_read": 0.25,
-        "tier": {
-          "type": "context",
-          "size": 200000
-        }
-      }
-    ],
-    "context_over_200k": {
-      "input": 2.5,
-      "output": 15,
-      "cache_read": 0.25
-    }
+    "input": 0.75,
+    "output": 3.75,
+    "cache_read": 0.075
   },
   "gemini-2.5-pro-preview-tts": {
     "provider": "google",
@@ -466,17 +376,17 @@
   },
   "gemini-4-argon": {
     "provider": "google",
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.1,
-    "input_audio": 2
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "input_audio": 4
   },
   "gemini-4-carbon": {
     "provider": "google",
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.1,
-    "input_audio": 2
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "input_audio": 4
   },
   "gemini-4-hydrogen": {
     "provider": "google",
@@ -942,16 +852,16 @@
   },
   "gpt-5.6": {
     "provider": "openai",
-    "input": 4,
-    "output": 20,
-    "cache_read": 0.4,
-    "cache_write": 5,
+    "input": 5,
+    "output": 30,
+    "cache_read": 0.5,
+    "cache_write": 6.25,
     "tiers": [
       {
-        "input": 8,
-        "output": 30,
-        "cache_read": 0.8,
-        "cache_write": 10,
+        "input": 10,
+        "output": 45,
+        "cache_read": 1,
+        "cache_write": 12.5,
         "tier": {
           "type": "context",
           "size": 272000
@@ -959,10 +869,10 @@
       }
     ],
     "context_over_200k": {
-      "input": 8,
-      "output": 30,
-      "cache_read": 0.8,
-      "cache_write": 10
+      "input": 10,
+      "output": 45,
+      "cache_read": 1,
+      "cache_write": 12.5
     }
   },
   "gpt-5.6-luna": {
@@ -992,16 +902,16 @@
   },
   "gpt-5.6-sol": {
     "provider": "openai",
-    "input": 4,
-    "output": 20,
-    "cache_read": 0.4,
-    "cache_write": 5,
+    "input": 5,
+    "output": 30,
+    "cache_read": 0.5,
+    "cache_write": 6.25,
     "tiers": [
       {
-        "input": 8,
-        "output": 30,
-        "cache_read": 0.8,
-        "cache_write": 10,
+        "input": 10,
+        "output": 45,
+        "cache_read": 1,
+        "cache_write": 12.5,
         "tier": {
           "type": "context",
           "size": 272000
@@ -1009,10 +919,10 @@
       }
     ],
     "context_over_200k": {
-      "input": 8,
-      "output": 30,
-      "cache_read": 0.8,
-      "cache_write": 10
+      "input": 10,
+      "output": 45,
+      "cache_read": 1,
+      "cache_write": 12.5
     }
   },
   "gpt-5.6-terra": {
@@ -1311,16 +1221,16 @@
   },
   "gpt-daybreak-blue-latest": {
     "provider": "openai",
-    "input": 4,
-    "output": 20,
-    "cache_read": 0.4,
-    "cache_write": 5,
+    "input": 5,
+    "output": 30,
+    "cache_read": 0.5,
+    "cache_write": 6.25,
     "tiers": [
       {
-        "input": 8,
-        "output": 30,
-        "cache_read": 0.8,
-        "cache_write": 10,
+        "input": 10,
+        "output": 45,
+        "cache_read": 1,
+        "cache_write": 12.5,
         "tier": {
           "type": "context",
           "size": 272000
@@ -1328,10 +1238,10 @@
       }
     ],
     "context_over_200k": {
-      "input": 8,
-      "output": 30,
-      "cache_read": 0.8,
-      "cache_write": 10
+      "input": 10,
+      "output": 45,
+      "cache_read": 1,
+      "cache_write": 12.5
     }
   },
   "gpt-daybreak-red-latest": {
@@ -1501,11 +1411,6 @@
       "cache_read": 1
     }
   },
-  "kimi-k2-thinking": {
-    "provider": "alibaba-cn",
-    "input": 0.574,
-    "output": 2.294
-  },
   "kimi-k2.5": {
     "provider": "alibaba-cn",
     "input": 0.574,
@@ -1658,11 +1563,6 @@
     "output": 0.5976,
     "cache_read": 0.0149
   },
-  "moonshot-kimi-k2-instruct": {
-    "provider": "alibaba-cn",
-    "input": 0.574,
-    "output": 2.294
-  },
   "o3": {
     "provider": "openai",
     "input": 2,
@@ -1717,11 +1617,6 @@
     "provider": "alibaba-cn",
     "input": 0.072,
     "output": 0.287
-  },
-  "qwen-math-turbo": {
-    "provider": "alibaba-cn",
-    "input": 0.287,
-    "output": 0.861
   },
   "qwen-max": {
     "provider": "alibaba-cn",
@@ -1820,12 +1715,6 @@
     "output": 0.989,
     "input_audio": 2.265,
     "output_audio": 8.974
-  },
-  "qwen3-vl-30b-a3b": {
-    "provider": "alibaba-cn",
-    "input": 0.108,
-    "output": 0.431,
-    "reasoning": 1.076
   },
   "qwen3-vl-plus": {
     "provider": "alibaba-cn",
@@ -2068,16 +1957,16 @@
   },
   "qwen3.7-plus": {
     "provider": "alibaba-cn",
-    "input": 0.276,
-    "output": 1.101,
-    "cache_read": 0.0552,
-    "cache_write": 0.345,
+    "input": 0.2208,
+    "output": 0.8808,
+    "cache_read": 0.04416,
+    "cache_write": 0.276,
     "tiers": [
       {
-        "input": 0.826,
-        "output": 3.301,
-        "cache_read": 0.1652,
-        "cache_write": 1.0325,
+        "input": 0.6608,
+        "output": 2.6408,
+        "cache_read": 0.13216,
+        "cache_write": 0.826,
         "tier": {
           "type": "context",
           "size": 256000
@@ -2085,10 +1974,10 @@
       }
     ],
     "context_over_200k": {
-      "input": 0.826,
-      "output": 3.301,
-      "cache_read": 0.1652,
-      "cache_write": 1.0325
+      "input": 0.6608,
+      "output": 2.6408,
+      "cache_read": 0.13216,
+      "cache_write": 0.826
     }
   },
   "qwen3.8-flash": {
@@ -2141,6 +2030,12 @@
     "input": 0.20175,
     "output": 1.21052,
     "cache_read": 0.04035
+  },
+  "step-5": {
+    "provider": "stepfun",
+    "input": 1.05043,
+    "output": 3.00124,
+    "cache_read": 0.10504
   },
   "step-5-preview": {
     "provider": "stepfun",
