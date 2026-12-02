@@ -1,10 +1,4 @@
 {
-  "chatgpt-image-latest": {
-    "provider": "openai",
-    "input": 5,
-    "output": 10,
-    "cache_read": 1.25
-  },
   "claude-fable-5": {
     "provider": "anthropic",
     "input": 10,
@@ -655,6 +649,13 @@
     "input": 2.395461,
     "output": 8.384113
   },
+  "glm-5.4": {
+    "provider": "zhipuai",
+    "input": 1.19516,
+    "output": 4.18306,
+    "cache_read": 0.29879,
+    "cache_write": 0
+  },
   "glm-5v-turbo": {
     "provider": "zhipuai",
     "input": 0.74698,
@@ -1250,12 +1251,6 @@
     "output": 75,
     "cache_read": 1.25,
     "cache_write": 15.625
-  },
-  "gpt-image-1.5": {
-    "provider": "openai",
-    "input": 5,
-    "output": 10,
-    "cache_read": 1.25
   },
   "grok-4.20-0309-non-reasoning": {
     "provider": "xai",
