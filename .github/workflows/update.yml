@@ -19,6 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Re-runs must start from the current branch, not the original run's SHA.
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -29,7 +32,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add models.json
-          git commit -m "chore: update model prices"
+          git commit -m "chore: update model prices" -m "Agent: codex"
           git push
       - uses: actions/configure-pages@v5
       - name: Prepare Pages artifact
@@ -39,4 +42,23 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - uses: actions/deploy-pages@v4
+      # The artifact service can briefly return no artifacts after upload.
+      # deploy-pages does not retry that lookup, so retry the action itself.
+      - name: Deploy Pages
+        id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying deployment
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 10
+      - name: Retry Pages deployment
+        if: steps.deploy.outcome == 'failure'
+        id: deploy_retry
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before final deployment attempt
+        if: steps.deploy_retry.outcome == 'failure'
+        run: sleep 20
+      - name: Final Pages deployment attempt
+        if: steps.deploy_retry.outcome == 'failure'
+        uses: actions/deploy-pages@v4
