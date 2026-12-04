@@ -1558,6 +1558,12 @@
     "output": 0.5976,
     "cache_read": 0.0149
   },
+  "minimax-m4": {
+    "provider": "minimax-cn",
+    "input": 0.7491,
+    "output": 2.9963,
+    "cache_read": 0.0449
+  },
   "o3": {
     "provider": "openai",
     "input": 2,
