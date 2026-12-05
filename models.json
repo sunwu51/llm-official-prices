@@ -2001,6 +2001,13 @@
     "output": 0.382,
     "cache_read": 0.014
   },
+  "qwen4-35b-a3b": {
+    "provider": "alibaba-cn",
+    "input": 0.059939,
+    "output": 0.359633,
+    "cache_read": 0.002997,
+    "cache_write": 0.074923
+  },
   "qwen4-max": {
     "provider": "alibaba-cn",
     "input": 1.497163,
