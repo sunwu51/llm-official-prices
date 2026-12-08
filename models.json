@@ -1834,6 +1834,20 @@
       }
     ]
   },
+  "qwen3.5-omni-flash": {
+    "provider": "alibaba-cn",
+    "input": 0.32931,
+    "output": 1.99083,
+    "input_audio": 2.694357,
+    "output_audio": 10.777427
+  },
+  "qwen3.5-omni-plus": {
+    "provider": "alibaba-cn",
+    "input": 1.047805,
+    "output": 5.987459,
+    "input_audio": 7.933384,
+    "output_audio": 31.883221
+  },
   "qwen3.5-plus": {
     "provider": "alibaba-cn",
     "input": 0.115,
